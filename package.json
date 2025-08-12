@@ -1,0 +1,52 @@
+{
+  "name": "@oraichain/example-mcp",
+  "version": "0.0.1",
+  "description": "Oraichain Example MCP Server",
+  "repository": "https://github.com/oraichain/example-mcp.git",
+  "keywords": [
+    "oraichain"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint . --config eslint.config.js",
+    "lint:fix": "eslint . --config eslint.config.js --fix",
+    "start": "node --experimental-specifier-resolution=node dist/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.58.0",
+    "axios": "0.21.4",
+    "axios-extensions": "3.1.6",
+    "ccxt": "^4.4.75",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "hyper-express": "^6.17.3",
+    "langchain": "^0.3.19",
+    "node-cache": "^5.1.2",
+    "vitest": "^3.0.9",
+    "winston": "^3.17.0",
+    "winston-transport": "^4.9.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@langchain/core": "^0.3.42",
+    "@langchain/langgraph": "^0.2.57",
+    "@langchain/mistralai": "^0.2.0",
+    "@types/bn.js": "^5.1.5",
+    "@types/cors": "^2.8.17",
+    "eslint": "^9.21.0",
+    "globals": "^13.24.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.24.1"
+  },
+  "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610"
+}

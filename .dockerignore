@@ -1,0 +1,26 @@
+# dependencies
+node_modules
+
+# build
+dist
+
+# editor
+.cursor
+.github
+tests
+
+# misc
+.env*
+.editorconfig
+.npmignore
+.gitignore
+.gitattributes
+.git
+.vscode
+.DS_Store
+README.md
+
+# docker
+Dockerfile
+.dockerignore
+docker-compose.yml
